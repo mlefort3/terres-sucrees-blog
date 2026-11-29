@@ -1,0 +1,29 @@
+name: "Ganache montée cannelé"
+category: mousse
+description: "Ganache montée au cannelé"
+ingredients:
+  - item: "130 g de chocolat blanc vegan"
+  - item: "150 g de crème liquide végétale (30 % MG) (1)"
+  - item: "150 g de crème liquide végétale (30 % MG) (2)"
+  - item: "35 g de cannelés cuits, puis refroidis"
+  - item: "1 gousse de vanille"
+  - item: "5 g de rhum"
+  - item: "3 g de pectine NH"
+  - item: "9 g de sucre"
+flavor:
+  - cannelé
+  - vanille
+  - rhum
+steps:
+  - "Chauffer la crème (1) avec la gousse de vanille fendue et grattée, le rhum et les cannelés"
+  - "Une fois à ébullition, mettre hors du feu et laisser infuser pendant 20 min"
+  - "Filtrer la crème"
+  - "Mélanger le sucre et la pectine"
+  - "Re-chauffer la crème (1)"
+  - "Ajouter le sucre et la pectine"
+  - "Porter le tout à ébullition"
+  - "Verser sur le chocolat blanc, laisser fondre et mélanger"
+  - "Ajouter la crème (2), bien mélanger le tout"
+  - "Filmer au contact, laisser reposer au froid minimum 4 heures"
+  - "Une fois bien refroidie, monter la ganache au batteur"
+

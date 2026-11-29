@@ -1,0 +1,15 @@
+name: "Croustillant chocolate caramel"
+category: croustillant
+description: "Croustillant au chocolat caramel"
+ingredients:
+  - item: "50 g de chocolat vegan au caramel (j'utilise le Linnolat)"
+  - item: "40 de purée d'amandes blanche"
+  - item: "15 g de riz soufflé"
+flavor:
+  - caramel
+  - amande
+steps:
+  - "Faire fondre le chocolat"
+  - "Ajouter la purée d'amandes et mélanger"
+  - "Ajouter le riz soufflé et mélanger"
+  - "Étaler sur le biscuit"

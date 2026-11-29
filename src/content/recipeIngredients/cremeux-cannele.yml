@@ -1,0 +1,23 @@
+name: "Crémeux cannelé"
+category: insert
+description: "Crémeux onctueux au cannelé"
+ingredients:
+  - item: "150 g de cannelés cuits puis refroidis"
+  - item: "180 g de crème végétale liquide"
+  - item: "120 g de lait de soja"
+  - item: "35 g de margarine"
+  - item: "5 g de sucre"
+  - item: "2 g de pectine NH"
+flavor:
+  - cannelé
+  - caramel
+  - rhum
+  - vanille
+steps:
+  - "Mixer les cannelés avec le lait de soja et la crème"
+  - "Mettre à chauffer le tout"
+  - "Mélanger le sucre et la pectine"
+  - "Ajouter ce mélange à la casserole"
+  - "Porter à ébullition pour 1-2 min"
+  - "Retirer du feu, ajouter la margarine et bien mixer le tout"
+  - "Transvaser dans le moule à insert souhaité, puis mettre au congélateur"
