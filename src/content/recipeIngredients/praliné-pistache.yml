@@ -1,0 +1,14 @@
+name: "Praliné pistache"
+category: insert
+description: "Praliné maison aux pistaches torréfiées"
+ingredients:
+  - item: "225 g de pistaches"
+  - item: "75 g de sucre"
+flavor:
+  - pistache
+steps:
+  - "Torréfier les pistaches 10 min à 180°C"
+  - "Réaliser un caramel à sec avec le sucre"
+  - "Verser le caramel en une fine couche sur un papier sulfurisé et laisser durcir"
+  - "Verser les pistaches et le caramel en morceaux dans un mixeur"
+  - "Mixer jusqu'à obtenir la consistance désirée (comme une pâte à tartiner), ajouter de l'huile de pépins de raisins si besoin"

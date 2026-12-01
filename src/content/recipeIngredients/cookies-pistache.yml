@@ -1,0 +1,30 @@
+name: "Cookies pistache & huile d’olive"
+category: biscuit
+description: "De bons cookies bien gourmands, et riches en pistaches. Pour 10 à 12 cookies."
+ingredients:
+  - item: "60 g de margarine végétale"
+  - item: "70 g de pâte de pistache 100 %"
+  - item: "25 g d’huile d’olive"
+  - item: "25 g de poudre de pistache"
+  - item: "80 g de cassonade"
+  - item: "10 g de sirop d’agave"
+  - item: "75 g de yaourt de soja"
+  - item: "½ cuillère à café d’extrait de vanille"
+  - item: "195 g de farine T55"
+  - item: "20 g de fécule de maïs"
+  - item: "4 g de levure chimique"
+  - item: "Une pincée de sel"
+  - item: "40 g de pistaches torréfiées concassées"
+  - item: "50 g de morceaux de chocolat blanc vegan"
+flavor:
+  - pistache
+  - huile d'olive
+steps:
+  - "Mélanger la margarine (en pommade), la pâte de pistache et l’huile d’olive"
+  - "Ajouter la cassonade et le sirop d’agave, puis mélanger"
+  - "Ajouter le yaourt de soja et la vanille"
+  - "Ajouter la farine, la poudre de pistache, la fécule, la levure et le sel"
+  - "Ajouter le chocolat blanc et les pistaches, mélanger le tout"
+  - "Réserver la pâte 1 à 2 h au réfrigérateur."
+  - "Former des boules de pâte et les aplatir légèrement"
+  - "Cuire environ 15 min à 170 degrés"
