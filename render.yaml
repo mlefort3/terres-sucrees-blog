@@ -17,6 +17,17 @@
 #     garde ces URLs hors de l'index ;
 #   - `*` en source capture la fin du chemin, réinjectée telle quelle dans
 #     `destination` ; `:nom` capture un segment.
+#
+# Barre finale : volontairement AUCUNE règle de redirection ici.
+#
+# Une règle `source: /:section/:slug` → `destination: /:section/:slug/` paraît
+# régler les doublons `/ingredients/x` ↔ `/ingredients/x/`, mais elle est
+# dangereuse sur Render : `:slug` accepte aussi un segment qui finit déjà par
+# une barre, la règle se re-déclenche sur sa propre destination et une URL
+# inexistante part en boucle 301 au lieu de renvoyer 404 (Render le documente
+# comme non fiable pour tous les cas). Les deux formes sont donc servies en 200
+# et c'est la balise canonical, identique sur les deux et pointant toujours sur
+# la forme avec barre finale, qui fait la déduplication côté Google.
 services:
   - type: web
     name: terres-sucrees
