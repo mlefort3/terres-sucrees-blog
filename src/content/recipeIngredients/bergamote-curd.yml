@@ -1,0 +1,25 @@
+name: "Bergamte curd"
+category: insert
+description: "Crème de bergamote"
+source:
+  title: "Adaptée de la recette de Lemon Curd de Perle en Sucre"
+  url: "https://perleensucre.com/lemon-curd-ou-creme-au-citron-vegan/"
+ingredients:
+  - item: "150 ml de jus de bergamote"
+  - item: "Le zeste d'une bergamote"
+  - item: "90 ml de lait de soja (ou autre lait végétal)"
+  - item: "110 g de sucre"
+  - item: "15 g de fécule de maïs"
+  - item: "60 g de margarine"
+flavor:
+  - bergamote
+steps:
+  - "Dans une casserole, mélanger le sucre, la fécule de maïs et le curcuma"
+  - "Ajouter petit à petit le lait en mélangeant"
+  - "Ajouter le jus de bergamote et le zeste"
+  - "Faire cuire sur feu moyen en mélangeant continuellement, jusqu'à ce que la crème épaississe un peu"
+  - "Porter à ébullition pour une minute, en continuant de mélanger"
+  - "Retirer du feu"
+  - "Ajouter la margarine puis mélanger jusqu'à ce que le mélange soit lisse et homogène"
+  - "Pour un meilleur résultat, mixer le tout (si possible)"
+  - "Verser dans un autre récipient et réserver au frais pour quelques heures"
