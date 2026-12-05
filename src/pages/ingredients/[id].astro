@@ -6,7 +6,9 @@
 // (ingrédients et étapes) et liste les recettes publiées qui l'utilisent.
 import BaseLayout from '@/layouts/BaseLayout'
 import ArrowLeft from '@/components/icons/ArrowLeft'
+import JsonLd from '@/components/JsonLd'
 import { getPosts, getRecipeIngredients } from '@/utils'
+import { absoluteUrl, breadcrumbJsonLd } from '@/utils/seo'
 
 export async function getStaticPaths() {
 	// Les préparations en brouillon n'ont pas de page.
@@ -38,9 +40,20 @@ const labelClass =
 const pageDescription =
 	description ??
 	`${name}, une préparation (${category}) à assembler dans vos pâtisseries végétales.`
+
+// Fil d'Ariane : accueil → catalogue des préparations → la préparation. Les
+// trois URLs sont canoniques (barre finale comprise) pour que Google rattache
+// la page à la bonne hiérarchie.
+const jsonLd = breadcrumbJsonLd([
+	{ name: 'Accueil', url: absoluteUrl('/') },
+	{ name: 'Les préparations', url: absoluteUrl('/ingredients/') },
+	{ name, url: absoluteUrl(`/ingredients/${ingredient.id}/`) }
+])
 ---
 
 <BaseLayout title={name} description={pageDescription} gradient>
+	<JsonLd data={jsonLd} />
+
 	<article class='min-w-full md:py-4 sm:max-w-none md:max-w-none'>
 		<a href='/ingredients/' class='pop-btn pop-btn--paper pop-btn--sm gap-2'>
 			<ArrowLeft width={16} height={16} />

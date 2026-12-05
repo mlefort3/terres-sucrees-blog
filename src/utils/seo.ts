@@ -107,8 +107,11 @@ export const recipeJsonLd = (input: RecipeJsonLdInput) => {
 	const category = input.categories?.[0]
 	const crumbs = [
 		{ name: 'Accueil', url: absoluteUrl('/') },
+		// La page de catégorie est servie en /category/<slug>/1/ : l'item du fil
+		// d'Ariane doit pointer sur cette URL canonique, pas sur la variante sans
+		// barre finale (deux URLs distinctes pour Google).
 		...(category
-			? [{ name: category, url: absoluteUrl(`/category/${sluglify(category.toLowerCase())}/1`) }]
+			? [{ name: category, url: absoluteUrl(`/category/${sluglify(category.toLowerCase())}/1/`) }]
 			: []),
 		{ name: input.title, url: input.url }
 	]

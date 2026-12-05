@@ -1,12 +1,22 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout'
 import IngredientsIndex from '@/components/IngredientsIndex'
+import JsonLd from '@/components/JsonLd'
+import { absoluteUrl, breadcrumbJsonLd } from '@/utils/seo'
 
 const description =
 	'Catalogue des préparations du site — fonds, biscuits, croustillants, inserts, mousses… Filtrer par mot-clé, par saveur ou par type.'
+
+// Même fil d'Ariane que sur les fiches : accueil → catalogue.
+const jsonLd = breadcrumbJsonLd([
+	{ name: 'Accueil', url: absoluteUrl('/') },
+	{ name: 'Les préparations', url: absoluteUrl('/ingredients/') }
+])
 ---
 
 <BaseLayout title='Préparations' description={description} gradient>
+	<JsonLd data={jsonLd} />
+
 	<article class='min-w-full md:py-4'>
 		<header class='flex flex-col gap-4'>
 			<span class='pop-chip pop-chip--mint w-fit'>Catalogue</span>
