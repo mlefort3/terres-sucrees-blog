@@ -58,3 +58,14 @@ services:
       - type: redirect
         source: /post/cookies-chocolat-noisette-copy/
         destination: /post/cookies-citron-noisette-citron-noir/
+      # Préparations « mousse vanille » fusionnées en une seule : les anciennes
+      # fiches redirigent vers /ingredients/mousse-vanille/.
+      - type: redirect
+        source: /ingredients/mousse-vanille-figuier-figueframboise/
+        destination: /ingredients/mousse-vanille/
+      - type: redirect
+        source: /ingredients/mousse-vanille-tarte-caramel-pcan/
+        destination: /ingredients/mousse-vanille/
+      - type: redirect
+        source: /ingredients/mousse-vanille-entremet-pomme-poire-vanille-caramel/
+        destination: /ingredients/mousse-vanille/

@@ -53,7 +53,7 @@ const pdfComponents = recipeIngredients.map((ingredient) => ({
 
 						{ingredient.data.source && (
 							<p class='text-sm text-slate-600 dark:text-ink-muted italic mb-3'>
-								Basé sur la recette de{' '}
+								{' '}
 								{typeof ingredient.data.source === 'string' ? (
 									ingredient.data.source
 								) : (

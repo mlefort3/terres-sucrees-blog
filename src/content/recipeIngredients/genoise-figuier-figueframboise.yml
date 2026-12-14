@@ -2,7 +2,7 @@ name: "Génoise"
 category: biscuit
 description: "Génoise vegan au mix Yumgo (pour un cercle de 24 cm de diamètre)"
 source:
-  title: "Yumgo"
+  title: "Recette de la marque Yumgo"
   url: "https://yumgo.fr/blogs/recettes/lettre-a-elise-tartelettes-x-yumgo?srsltid=AU7gw4Vy7cNbCJoYbJrrrzoHc3IcifN_SuRDXlI172TOS6aMk0_1ibIT"
 ingredients:
   - item: "45 g de mix Yumgo génoise"

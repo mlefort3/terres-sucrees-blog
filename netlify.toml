@@ -73,3 +73,23 @@
   to = "/post/cookies-citron-noisette-citron-noir/"
   status = 301
   force = true
+
+# Préparations « mousse vanille » fusionnées en une seule : les anciennes fiches
+# redirigent vers /ingredients/mousse-vanille/.
+[[redirects]]
+  from = "/ingredients/mousse-vanille-figuier-figueframboise/"
+  to = "/ingredients/mousse-vanille/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ingredients/mousse-vanille-tarte-caramel-pcan/"
+  to = "/ingredients/mousse-vanille/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ingredients/mousse-vanille-entremet-pomme-poire-vanille-caramel/"
+  to = "/ingredients/mousse-vanille/"
+  status = 301
+  force = true

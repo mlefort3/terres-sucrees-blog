@@ -2,7 +2,7 @@ name: "Pâte sucrée"
 category: pâte
 description: "Pâte sucrée vegan à base de substitut d'œuf Yumgo"
 source:
-  title: "Yumgo"
+  title: "Recette de la marque Yumgo"
   url: "https://yumgo.fr/blogs/recettes/pate-sucree?srsltid=AfmBOoqMxnh9QhvHSMeGTHT-zAb0heeFzSJA1AX7anIlXuhrFwcgH2y_"
 ingredients:
   - item: "200 g de farine"
