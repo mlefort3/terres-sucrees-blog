@@ -64,6 +64,7 @@ export default defineConfig({
 						type: 'string',
 						name: 'prepTime',
 						label: 'Temps de préparation',
+						required: true,
 						description:
 							'Temps actif au format ISO 8601, ex. « PT45M » ou « PT1H30M ». Repris dans les données structurées.',
 						ui: {
@@ -77,6 +78,7 @@ export default defineConfig({
 						type: 'string',
 						name: 'cookTime',
 						label: 'Temps de cuisson',
+						required: true,
 						description:
 							'Temps au four ou sur le feu au format ISO 8601, ex. « PT20M » ou « PT1H ». Repris dans les données structurées.',
 						ui: {

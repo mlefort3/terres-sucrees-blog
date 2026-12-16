@@ -18,9 +18,9 @@ const blog = defineCollection({
 				.or(z.date())
 				.transform((val) => new Date(val)),
 			// Temps de préparation et de cuisson, repris dans le JSON-LD (Google les
-			// recommande ensemble). Absents : aucune durée n'est déclarée.
-			prepTime: isoDuration.optional(),
-			cookTime: isoDuration.optional(),
+			// recommande ensemble). Obligatoires : chaque recette doit les déclarer.
+			prepTime: isoDuration,
+			cookTime: isoDuration,
 			heroImage: image(),
 			categories: z.array(z.enum(CATEGORIES)),
 			tags: z.array(z.string()),
