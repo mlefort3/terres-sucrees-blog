@@ -49,7 +49,9 @@ const recipeIngredients = defineCollection({
 		ingredients: z.array(
 			z.object({
 				item: z.string(),
-				quantity: z.string().optional()
+				quantity: z.string().optional(),
+				// Lien vers une autre préparation (ex. « /ingredients/…/ »)
+				link: z.string().optional()
 			})
 		),
 		// Saveurs portées par la préparation (ex. « vanille », « chocolat noir »)

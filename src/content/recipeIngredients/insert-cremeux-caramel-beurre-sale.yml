@@ -1,0 +1,22 @@
+name: "Insert crémeux caramel beurre salé"
+category: insert
+description: "Insert crémeux au caramel beurre salé, adapté en version vegan"
+ingredients:
+  - item: "125 g de lait végétal"
+  - item: "75 g de crème végétale liquide"
+  - item: "90 g de caramel beurre salé maison"
+    link: "/ingredients/caramel-beurre-sale-tarte-caramel-pcan/"
+  - item: "5 g de sucre cristal"
+  - item: "4 g de pectine NH"
+  - item: "Sel (facultatif)"
+flavor:
+  - caramel
+steps:
+  - "Mélanger le sucre cristal et la pectine NH"
+  - "Faire chauffer le lait végétal et la crème végétale liquide"
+  - "Ajouter le mélange sucre/pectine dans le liquide chaud et porter à ébullition pendant 1 à 2 minutes"
+  - "Hors du feu, ajouter le caramel beurre salé et mélanger jusqu'à ce que le tout soit homogène"
+  - "Ajouter une pincée de sel si souhaité"
+  - "Mixer au mixeur plongeant"
+  - "Verser dans un moule à insert"
+  - "Laisser prendre au froid"
