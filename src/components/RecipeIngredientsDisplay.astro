@@ -86,7 +86,13 @@ const pdfComponents = recipeIngredients.map((ingredient) => ({
 										ingredient.data.ingredients.map((ing) => (
 											<li class='text-[15px] leading-relaxed text-ink/80 dark:text-ink-body'>
 												<span class='font-bold text-primary dark:text-primary_second'>– </span>
-												{ing.item}
+												{ing.link ? (
+													<a href={ing.link} class='font-medium text-primary hover:underline'>
+														{ing.item}
+													</a>
+												) : (
+													ing.item
+												)}
 												{ing.quantity && (
 													<span class='text-slate-500 dark:text-ink-faint text-sm'>
 														{' '}
