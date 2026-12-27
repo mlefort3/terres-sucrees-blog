@@ -401,6 +401,7 @@
 		"compatibles": [],
 		"ingredients": [
 			"biscuit-genoise",
+			"biscuit-imitation-mousse-vegetale",
 			"biscuit-madeleine",
 			"biscuit-madeleine-citron",
 			"biscuit-madeleine-citron-vert",
@@ -545,7 +546,7 @@
 			"cremeux-praline",
 			"cremeux-praline-noix-de-pecan",
 			"croustillant-chocolat-noir",
-			"croustillant-praline",
+			"croustillant-praline-sarrasin",
 			"croustillant-praline-cajou",
 			"croustillant-praline-noix-de-pecan",
 			"croustillant-praline-royal-chocolat",

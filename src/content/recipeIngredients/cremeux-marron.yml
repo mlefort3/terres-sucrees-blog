@@ -1,0 +1,20 @@
+name: "Crémeux marron"
+category: insert
+description: "Crémeux onctueux à la purée de marron"
+ingredients:
+  - item: "150 g de purée de marron nature (non sucrée)"
+  - item: "150 g de lait de soja"
+  - item: "80 g de crème végétale Flora 31 %"
+  - item: "5 g de pectine NH nappage"
+  - item: "20 g de sucre"
+  - item: "20 g de margarine"
+flavor:
+  - châtaigne
+steps:
+  - "Mélanger le sucre et la pectine"
+  - "Dans une casserole, faire chauffer le lait de soja et la crème végétale Flora 31 %"
+  - "Ajouter le mélange sucre/pectine"
+  - "Porter à ébullition pour 1-2 min"
+  - "Hors du feu, ajouter la purée de marron et mélanger"
+  - "Hors du feu, ajouter la margarine et mélanger"
+  - "Mixer pour obtenir un résultat homogène (facultatif si tout se mélange bien)"

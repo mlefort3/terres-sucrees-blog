@@ -1,0 +1,23 @@
+name: "Biscuit imitation mousse végétale"
+category: biscuit
+description: "Biscuit vert cuit au micro-ondes, pour imiter la mousse végétale (lichen) en décor"
+source:
+  title: "Matt's Bakery - Mousse végétale comestible"
+  url: "https://www.mattsbakery.fr/actualites/mousse-vegetale-comestible"
+ingredients:
+  - item: "14 g de Yumgo entier en poudre"
+  - item: "36 g d'eau (pour réhydrater le Yumgo)"
+  - item: "50 g de sucre"
+  - item: "50 g de farine"
+  - item: "4 g de levure chimique"
+  - item: "Colorant vert"
+flavor:
+  - neutre
+steps:
+  - "Réhydrater le Yumgo entier en mélangeant la poudre et l'eau"
+  - "Dans un bol, fouetter le Yumgo réhydraté avec le sucre jusqu'à obtenir une consistance mousseuse"
+  - "Ajouter le colorant vert et fouetter à nouveau"
+  - "Incorporer la farine et la levure tamisées et mélanger délicatement à la maryse"
+  - "Verser la pâte dans un récipient adapté au micro-ondes"
+  - "Cuire 3 minutes au micro-ondes"
+  - "Laisser refroidir, puis émietter pour imiter la mousse végétale"

@@ -1,0 +1,27 @@
+name: "Biscuit châtaigne sans gluten"
+category: biscuit
+description: "Biscuit châtaigne sans gluten (pour une plaque 30×20 cm)"
+ingredients:
+  - item: "90 g de farine de châtaigne"
+  - item: "40 g de farine de riz blanc"
+  - item: "40 g de fécule de maïs"
+  - item: "100 g de sucre"
+  - item: "8 g de levure chimique sans gluten"
+  - item: "1 pincée de sel"
+  - item: "120 g de yaourt de soja"
+  - item: "60 g de lait d’avoine (certifié sans gluten)"
+  - item: "80 g de margarine fondue"
+  - item: "1 c. à café d’extrait de vanille"
+  - item: "1 c. à café de vinaigre de cidre"
+flavor:
+  - neutre
+steps:
+  - "Préchauffer le four à 170°C (chaleur tournante)"
+  - "Dans un bol, mélanger la farine de châtaigne, la farine de riz blanc, la fécule de maïs, le sucre, la levure chimique sans gluten et le sel"
+  - "Dans un autre bol, fouetter ensemble le yaourt de soja, le lait d’avoine, la margarine fondue, l’extrait de vanille, et le vinaigre de cidre"
+  - "Verser les liquides dans les ingrédients secs."
+  - "Mélanger doucement jusqu’à obtention d’une pâte lisse et homogène"
+  - "Étaler la pâte uniformément (1 cm d’épaisseur) sur la plaque."
+  - "Enfourner pour 12 à 15 minutes, jusqu’à ce que le biscuit soit doré et souple au toucher."
+  - "Laisser refroidir"
+  - "Réserver"
